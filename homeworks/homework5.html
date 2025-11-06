@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #0b0e17;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 15px;
+            background: rgb(78, 78, 78);
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        main {
+            padding: 30px;
+        }
+        .cards {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-direction: column;
+        }
+        .card {
+            background: #151a27;
+            border-radius: 10px;
+            padding: 20px;
+            width: 70%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            text-align:start;
+        }
+        .card a {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: #fff;
+            background: linear-gradient(90deg, #00eaff, #007bff);
+            padding: 8px 16px;
+            border-radius: 6px;
+            transition: 0.3s ease;
+        }
+    
+        .card a:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px #00eaff;
+        }
+        footer{
+            background: rgb(78, 78, 78);
+            padding: 10px;
+            font-size: small;
+            color: rgb(151, 151, 151);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="">Accueil</a>
+            <a href="">Formations</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section class="hi">
+            <h1>Bienvenue sur mon site </h1>
+            <p>je suis Hichem.etudiant de Imene Sarra la formatrice</p>
+        </section>
+        <hr>
+        <section>
+            <h1>Formations recentes</h1>
+            <div class="cards">
+                <div class="card">
+                    <h2>Introduction to HTML & CSS</h2>
+                    <p>Learn the basics of web developement and build your first ever webPage with me </p>
+                    <a href="https://meelax0.github.io/FinalProject/" target="_blank">Open learning platform</a>
+                </div>
+                <div class="card">
+                    <h2>Java script for beginners</h2>
+                    <p>Learn how to make your page interactive using JavaScript</p>
+                    <a href="#" target="_blank">Open learning platform</a>
+                </div>
+            </div>
+        </section><hr>
+        <section class="Contact">
+            <h4>Contact</h4>
+            <address>
+                <p>Email : bouheraoua.rabah006@gmail.com</p>
+                <p>Telepone : 06 00 00 00 00</p>
+            </address>
+        </section>
+    </main>
+    <footer>
+        <p>2025- Created by bouheraoua Rabah Hichem ...</p>
+    </footer>
+</body>
+</html>
